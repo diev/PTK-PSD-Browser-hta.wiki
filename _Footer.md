@@ -1,3 +1,1 @@
-
-***
-[http://dievdo.ru/](http://dievdo.ru/)
+Дмитрий Евдокимов, [http://dievdo.ru/](http://dievdo.ru/)
