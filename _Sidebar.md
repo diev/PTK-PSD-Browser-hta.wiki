@@ -1,0 +1,1 @@
+[Оглавление](https://github.com/diev/PTK-PSD-Browser-hta/wiki)
